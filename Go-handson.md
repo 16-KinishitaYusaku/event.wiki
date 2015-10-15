@@ -4,7 +4,7 @@
 ※当日は<b>～12:50</b>までに渋谷ヒカリエ11階にご集合ください。(スタッフが17階までご案内いたします。)
 
 #■イベント概要
-[Laravelエキスパート養成読本](http://jumilla.me/laravel-export-book-released)の著者：古川文生氏が教える、[Laravel(ララベル)5.1](http://laravel.com/docs/5.1/releases)体験ハンズオンセミナーです。<br>
+日本最大のGo言語のカンファレンスであるGoCon主催の上田氏が教える、[Golang(Go言語)](https://golang.org/)体験ハンズオンセミナーです。<br>
 <br>
 イベント冒頭にてLaravel5.1の概要に関する講義が行われたあと、<br>
 実際に手を動かしながらLaravel5.1の基礎を一通り体験して頂きます。<br>
