@@ -1,0 +1,1 @@
+[GoCon](http://gocon.connpass.com/event/21550/)
